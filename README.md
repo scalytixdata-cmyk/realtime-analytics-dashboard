@@ -60,6 +60,6 @@ Production-grade real-time analytics dashboard with **live data streaming**, aut
 
 <div align="center">
 
-**Built by [Scalytix Data Analytics](https://github.com/scalytixdata-cmyk) | Kochi, Kerala**
+**Built by [Scalytix Data Analytics](https://github.com/scalytixdata-cmyk) | Malappuram, Kerala**
 
 </div>
